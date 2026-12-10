@@ -6,14 +6,13 @@ stVirtual, a niche-informed multi-agent generative framework for reconstructing 
 
 ![stVirtual](Slogan.png)
 
+### The implementations of stVirtual, as well as tutorials, can be found at https://stVirtual-tutorial.readthedocs.io/en/latest/.
 
 ## Installation
 
-The code was tested on a workstation equipped with a 208-core Intel(R) Xeon(R) Platinum 8473C CPU, 512 GB of RAM, and an NVIDIA RTX PRO 6000 GPU with 96 GB of RAM, running Ubuntu 24.04.3 LTS and Python 3.12.11. If possible, stVirtual should be run with CUDA acceleration.
+The code was tested on a workstation equipped with a 208-core Intel(R) Xeon(R) Platinum 8473C CPU, 512 GB of RAM, and an NVIDIA RTX PRO 6000 GPU with 96 GB of RAM, running Ubuntu 24.04.3 LTS and Python 3.12.11. If possible, stVirtual should be run with CUDA acceleration. Most model training for dataset including Mbrain and human gastric cancer needs 64 GB system RAM and 24 GB GPU memory. Please ref to our [test](https://stvirtual-tutorial.readthedocs.io/en/latest/docs/runtime-and-resources.html).
 
-For the Mbrain example, we recommend **at least 64 GB system RAM and 24 GB GPU memory**. See [Quick start](https://github.com/YjZhou16/stVirtual/wiki/Quick-start).
-
-### Model runtime
+### System requirements
 
 The model runtime is distributed as a precompiled wheel for CPython 3.12 on Linux x86_64.
 
@@ -44,23 +43,23 @@ For CUDA, install a PyTorch build that matches your CUDA version, then install t
 
 ## Start with an example
 
-Follow the [Quick start](https://github.com/YjZhou16/stVirtual/wiki/Quick-start) to quickly get started with stVirtual.
+Follow the [Quick-start](https://stvirtual-tutorial.readthedocs.io/en/latest/docs/quickstart.html) to quickly get started with stVirtual.
 
 ## Data availability
 
-Data sources, required files, and local folders are listed in the **Input data** section of each [Wiki workflow](https://github.com/YjZhou16/stVirtual/wiki) below.
+Data sources, required files, and local folders are listed in the **Input data** section of each [Data availability](https://stvirtual-tutorial.readthedocs.io/en/latest/docs/data.html) below.
 
 ## Tutorials
 
 [Notebook tutorials on Read the Docs](https://stVirtual-tutorial.readthedocs.io/en/latest/) cover preprocessing, training, results, and perturbation experiments.
 
-- [Quick start](https://github.com/YjZhou16/stVirtual/wiki/Quick-start) — Mbrain.
-- [3D tissue reconstruction](https://github.com/YjZhou16/stVirtual/wiki/3D-tissue-reconstruction) — HMLN, Mbrain, and Human breast cancer.
-- [Developmental reconstruction across time](https://github.com/YjZhou16/stVirtual/wiki/Developmental-reconstruction-across-time) — Membryo and Mcardiac_EA.
-- [Cancer progression across stages](https://github.com/YjZhou16/stVirtual/wiki/Cancer-progression-across-stages) — Human gastric cancer and Human lung cancer.
-- [4D spatiotemporal development reconstruction](https://github.com/YjZhou16/stVirtual/wiki/4D-spatiotemporal-development-reconstruction) — Mcardiac.
+- Quick start — [Mbrain](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mbrain/index.html).
+- 3D tissue reconstruction — [HMLN](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/HMLN/index.html), [Mbrain](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mbrain/index.html), and [Human breast cancer](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/human_breast_cancer/index.html).
+- Developmental reconstruction across time — [Membryo](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Membryo/index.html) and [Mcardiac_EA](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mcardiac_EA/index.html).
+- Cancer progression across stages — [Human gastric cancer](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/human_gastric_cancer/index.html) and [Human lung cancer](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/human_lung_cancer/index.html).
+- 4D spatiotemporal development reconstruction — [Mcardiac](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mcardiac/index.html).
 
-- [Perturbation](https://github.com/YjZhou16/stVirtual/wiki/Perturbation) — Human gastric cancer, Human lung cancer, Mcardiac, and Mcardiac_EA.
+- Perturbation — [Human gastric cancer](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/human_gastric_cancer/perturb/index.html), [Human lung cancer](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/human_lung_cancer/perturb/index.html), [Mcardiac](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mcardiac/perturb/index.html), and [Mcardiac_EA](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mcardiac_EA/perturb/index.html).
 
 ## Citation
 
