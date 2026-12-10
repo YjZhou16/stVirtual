@@ -32,10 +32,9 @@ source env/activate.sh
 python -c "from stvirtual.models import stage1_3d, stage2_3d; print('stVirtual models ready')"
 ```
 
-`requirements.txt` installs the bundled `stvirtual-core` wheel before installing
-the public package in editable mode. The wheel checksum is listed in `wheels/SHA256SUMS`.
+For CUDA users, install a PyTorch build that matches your CUDA version, then install the remaining dependencies with `pip install -r requirements.txt`.
+`requirements.txt` first installs the bundled `stvirtual-core` wheel, then installs the public package in editable mode. The wheel checksum is recorded in `wheels/SHA256SUMS`.
 
-For CUDA, install a PyTorch build that matches your CUDA version, then install the remaining dependencies with `pip install -r requirements.txt`.
 
 ### Typical installation time:
 
