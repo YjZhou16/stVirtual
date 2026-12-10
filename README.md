@@ -11,6 +11,7 @@ stVirtual, a niche-informed multi-agent generative framework for reconstructing 
 ## Installation
 
 The code was tested on a workstation equipped with a 208-core Intel(R) Xeon(R) Platinum 8473C CPU, 512 GB of RAM, and an NVIDIA RTX PRO 6000 GPU with 96 GB of RAM, running Ubuntu 24.04.3 LTS and Python 3.12.11. If possible, stVirtual should be run with CUDA acceleration. 
+
 Most training tasks (e.g., Mbrain and human gastric cancer) run with 64 GB of system RAM and 24 GB of GPU memory, while larger-scale or 4D datasets (such as Mcardiac, HMLN, and Membryo) require 128–512 GB of system RAM and 32–80 GB of GPU memory. For more details, please see our [test](https://stvirtual-tutorial.readthedocs.io/en/latest/docs/runtime-and-resources.html).
 
 ### System requirements
