@@ -10,7 +10,8 @@ stVirtual, a niche-informed multi-agent generative framework for reconstructing 
 
 ## Installation
 
-The code was tested on a workstation equipped with a 208-core Intel(R) Xeon(R) Platinum 8473C CPU, 512 GB of RAM, and an NVIDIA RTX PRO 6000 GPU with 96 GB of RAM, running Ubuntu 24.04.3 LTS and Python 3.12.11. If possible, stVirtual should be run with CUDA acceleration. Most training tasks (e.g., Mbrain and human gastric cancer) can be run with 64 GB system RAM and 24 GB GPU memory, whereas larger-scale or 4D datasets (such as Mcardiac, HMLN, and Membryo) require 128–512 GB system RAM and 32–80 GB GPU memory. For runtime details, see our [test](https://stvirtual-tutorial.readthedocs.io/en/latest/docs/runtime-and-resources.html).
+The code was tested on a workstation equipped with a 208-core Intel(R) Xeon(R) Platinum 8473C CPU, 512 GB of RAM, and an NVIDIA RTX PRO 6000 GPU with 96 GB of RAM, running Ubuntu 24.04.3 LTS and Python 3.12.11. If possible, stVirtual should be run with CUDA acceleration. 
+Most training tasks (e.g., Mbrain and human gastric cancer) run with 64 GB of system RAM and 24 GB of GPU memory, while larger-scale or 4D datasets (such as Mcardiac, HMLN, and Membryo) require 128–512 GB of system RAM and 32–80 GB of GPU memory. For more details, please see our [test](https://stvirtual-tutorial.readthedocs.io/en/latest/docs/runtime-and-resources.html).
 
 ### System requirements
 
@@ -51,7 +52,7 @@ Data sources, required files, and local folders are listed in the **Input data**
 
 ## Tutorials
 
-[Notebook tutorials on Read the Docs](https://stVirtual-tutorial.readthedocs.io/en/latest/) cover preprocessing, training, results, and perturbation experiments.
+[Notebook tutorials](https://stVirtual-tutorial.readthedocs.io/en/latest/) cover preprocessing, training, results, and perturbation experiments.
 
 - Quick start — [Mbrain](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mbrain/index.html).
 - 3D tissue reconstruction — [HMLN](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/HMLN/index.html), [Mbrain](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/Mbrain/index.html), and [Human breast cancer](https://stvirtual-tutorial.readthedocs.io/en/latest/experiments/human_breast_cancer/index.html).
@@ -63,4 +64,4 @@ Data sources, required files, and local folders are listed in the **Input data**
 
 ## Citation
 
-Yijin Zhou, ..., Luonan Chen*, Chunman Zuo*. Reconstructing tissue-state transitions and enabling in silico perturbation from spatial omics through niche-informed multi-agent learning. Under review (2026).
+Yijin Zhou, Kai Li, Luonan Chen*, Chunman Zuo*. Reconstructing tissue-state transitions and enabling in silico perturbation from spatial omics through niche-informed multi-agent learning. Under review (2026).
