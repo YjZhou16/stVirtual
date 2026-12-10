@@ -2,7 +2,7 @@
 
 Use Mbrain T168 to T170 as the first example. Complete [environment setup](getting_started.md#download-stvirtual-and-set-up-the-environment) and extract the tutorial bundle. The paths below are relative to the extracted tutorial folder.
 
-Recommended memory for this example: **at least 64 GB RAM and 24 GB GPU memory**. See the [memory measurements](runtime-and-resources.md#mbrain-memory-check).
+Recommended memory for this example: **at least 64 GB RAM and 24 GB GPU memory**. See the [memory check](runtime-and-resources.md#memory-check).
 
 ## 1. Prepare data
 

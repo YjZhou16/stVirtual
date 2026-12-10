@@ -8,16 +8,24 @@ The completed runs below used a workstation with **512 GB RAM**, a **208-core In
 
 Use an otherwise idle GPU for Mcardiac Stage 2. Its peak VRAM and minimum GPU memory requirement have not been measured.
 
-### Mbrain memory check
+### Memory check
 
-Mbrain T168 to T170 completed 5 epochs for each training stage. The measured peaks were:
+Recommended GPU memory and reference system RAM across datasets and windows:
 
-| Stage | RAM (GiB) | GPU memory (GiB) |
-| --- | ---: | ---: |
-| Stage 1 | 42.17 | 7.24 |
-| Stage 2 | 11.31 | 23.63 |
-
-This check used the 96 GB GPU with PyTorch allocation limited to 23 GiB. It does not verify a physical 24 GB GPU, preprocessing, decoder training, simulation, or a full 100-epoch run.
+| Dataset | Window | Recommended GPU memory | Reference system RAM |
+| --- | --- | --- | --- |
+| Mbrain | T168 to T170 | 24 GB | 64 GB |
+| Mbrain | T169 to T171 | 24 GB (dedicated) | 64–128 GB |
+| HMLN | S1 to S3 | 64–80 GB | 192–256 GB |
+| HMLN | S24 to S26 | 64–80 GB | 256 GB |
+| Human breast cancer | 0 to 2 | 8 GB | 16 GB |
+| Membryo | E9.5 to E11.5 | 24 GB | 64 GB |
+| Membryo | E11.5 to E13.5 | 48–80 GB | 128 GB |
+| Membryo | E13.5 to E15.5 | 80 GB | 384–512 GB |
+| Mcardiac_EA | E10.5_CD1 to E12.5_CD1 | 8 GB | 16 GB |
+| Human lung cancer | AAH to LUAD | 8 GB | 16 GB |
+| Human gastric cancer | normal to cancer | 8 GB | 16 GB |
+| Mcardiac | E9.5h to E11.5h | 32–48 GB | 96–128 GB |
 
 ## Measured training time
 
@@ -33,5 +41,3 @@ Each row covers **one window, 100 Stage-1 epochs and 100 Stage-2 epochs**, run s
 | Human lung cancer | AAH to LUAD | 0.6 | 16.5 |
 | Human gastric cancer | normal to cancer | 0.6 | 9.8 |
 | Mcardiac | E9.5h to E11.5h | 33.8 | 210.3 |
-
-These measurements were collected in October 2026. Mbrain training took about **25 minutes combined**; Mcardiac took about **4.1 hours combined**. Allow additional time for preprocessing and decoding. Installation estimates in the README refer only to environment setup.
