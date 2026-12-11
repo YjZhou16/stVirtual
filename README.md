@@ -2,10 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23192164.svg)](https://doi.org/10.5281/zenodo.23192164)
 
-stVirtual is a niche-informed multi-agent generative framework for reconstructing intermediate tissue states in 3D and 4D and inferring population-level transitions from sparse spatial, temporal, and disease-stage measurements. Detailed documentation, installation instructions, and step-by-step tutorials are available at stVirtual documentation: https://stVirtual-tutorial.readthedocs.io/en/latest/.
+stVirtual is a niche-informed multi-agent generative framework for reconstructing intermediate tissue states in 3D and 4D and inferring population-level transitions from sparse spatial, temporal, and disease-stage measurements. 
 
 ![stVirtual](Slogan.png)
 
+Detailed documentation, installation instructions, and step-by-step tutorials are available at stVirtual documentation: https://stVirtual-tutorial.readthedocs.io/en/latest/.
 
 ## Installation
 
