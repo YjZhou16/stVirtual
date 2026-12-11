@@ -34,7 +34,7 @@ python -c "from stvirtual.models import stage1_3d, stage2_3d; print('stVirtual m
 
 The `requirements.txt` file specifies the required dependencies. If needed, install a CUDA-compatible PyTorch build before installing the remaining dependencies.
 
-### Estimated installation time:
+### Estimated installation time
 
 - Existing CUDA-compatible environment: 5-15 minutes
 - Fresh Linux environment: 20-60 minutes
